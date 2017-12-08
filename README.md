@@ -17,7 +17,9 @@
 ### Operations:
 ##### Create your SNS Topic in your Central Account
 1. ![alt text][sns-topic-1]
+
 2. ![alt text][sns-topic-2]
+
 3. ![alt text][sns-topic-3]
 
 [Back to Steps](#steps)
