@@ -18,9 +18,9 @@
 ##### Create your SNS Topic in your Central Account
 1. **Create A SNS Topic**<br />
 ![alt text][sns-topic-1]
-2. **Enter A SNS Topic Name and Display Name. I used SamlIntegration in both boxes.**
+2. **Enter A SNS Topic Name and Display Name. I used SamlIntegration in both boxes.**<br />
 ![alt text][sns-topic-2]
-3. **Add your Lambda Subscription**
+3. **Add your Lambda Subscription** _Note: Do this only after you created the Lambda Function_<br />
 ![alt text][sns-topic-3]
 
 [Back to Steps](#steps)
