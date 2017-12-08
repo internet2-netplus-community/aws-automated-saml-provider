@@ -17,6 +17,7 @@
 ### Operations:
 ##### Create your SNS Topic in your Central Account
 1. **Create A SNS Topic**
+
 ![alt text][sns-topic-1]
 2. **Enter A SNS Topic Name and Display Name. I used SamlIntegration in both boxes.**
 ![alt text][sns-topic-2]
