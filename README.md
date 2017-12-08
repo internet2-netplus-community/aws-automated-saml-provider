@@ -6,8 +6,12 @@
 * You will run cloudformation in a new account
 
 ### Steps:
-1. Create your SNS Topic in your Central Account
+1. [Create your SNS Topic in your Central Account](#StepOne)
 2. Create S3 Bucket in your Central Account
 3. Populate S3 Bucket in your Central Account
 4. Create your Lambda Function in your Central Account
 5. Run your CloudFormation Template in New Account
+
+### Operations:
+---
+##### <a name="StepOne"></a>Create your SNS Topic in your Central Account
